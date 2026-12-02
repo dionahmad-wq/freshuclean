@@ -13,7 +13,8 @@ Gelb markierte Stellen auf der Seite fehlen noch. Der gelbe „Entwurf“-Balken
 - [ ] Öffnungszeiten
 - [x] Leistungen und Preise nach Fahrzeugklasse (laut Flyer)
 - [ ] Aktion „Reifenwechsel gratis“: Enddatum? (im `CONFIG` bei `aktionBis`, ausschalten mit `aktion: false`)
-- [ ] 4–8 Vorher/Nachher-Fotopaare (gleicher Winkel)
+- [x] Vorher/Nachher: 3 Paare + Clip aus Instagram-Video (Innenraum Van) – weitere Videos/Fotos gern
+- [ ] Erlaubnis des Kunden, die Instagram-Inhalte auf der Webseite zu nutzen (kurz bestätigen lassen)
 - [ ] Mobil (kommt zum Kunden) oder nur Standort? → Ablauf Schritt 2 anpassen
 - [ ] Impressum-Angaben (Name des Inhabers, Anschrift, Kontakt, ggf. USt-ID) + Datenschutzerklärung
 - [ ] Domain (läuft auf den Namen des Kunden)

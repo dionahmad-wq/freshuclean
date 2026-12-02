@@ -139,15 +139,20 @@
   .tier .btn { width: 100%; }
   .fine { margin: 26px 0 0; font-size: .82rem; color: var(--faint); max-width: 52rem; }
 
-  /* Vorher / Nachher */
-  .ba-wrap { max-width: 920px; }
-  .ba { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--ink-2); user-select: none; touch-action: pan-y; }
-  .ba svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-  .ba .after { clip-path: inset(0 0 0 var(--pos, 50%)); }
-  .ba .handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 1px; background: var(--ivory); pointer-events: none; }
-  .ba .handle::after { content: ""; position: absolute; top: 50%; left: 50%; width: 34px; height: 34px; transform: translate(-50%,-50%) rotate(45deg); border: 1px solid var(--ivory); background: rgba(18,18,18,.55); }
-  .ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
-  .ba-cap { display: flex; justify-content: space-between; margin-top: 14px; font-size: .66rem; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+  /* Vorher / Nachher als Bildpaare */
+  .pairs { display: grid; gap: 28px; }
+  .pair { margin: 0; }
+  .pair .imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .pair .ph-img { position: relative; overflow: hidden; background: var(--ink-3); aspect-ratio: 3 / 4; }
+  .pair img { width: 100%; height: 100%; object-fit: cover; }
+  .pair .tag { position: absolute; left: 10px; bottom: 10px; font-size: .6rem; letter-spacing: .22em; text-transform: uppercase; padding: 5px 9px; background: rgba(18,18,18,.78); color: var(--ivory); border: 1px solid var(--line-2); }
+  .pair .tag.after { border-color: var(--violet); }
+  .pair figcaption { display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .pair figcaption b { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; }
+  .pair figcaption span { font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--faint); align-self: center; }
+  .clip { display: grid; gap: 24px; align-items: center; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+  .clip video { width: 100%; max-width: 360px; aspect-ratio: 3 / 4; object-fit: cover; display: block; background: var(--ink-3); }
+  .clip h3 { font-size: 1.8rem; margin: 10px 0 12px; }
 
   /* Ablauf */
   .steps { display: grid; gap: 0; counter-reset: s; list-style: none; padding: 0; margin: 0; }
@@ -203,6 +208,8 @@
     .visit { grid-template-columns: 1fr 1.1fr; gap: 72px; align-items: start; }
     .wa { display: none; }
     .tiers { grid-template-columns: repeat(4, 1fr); }
+    .pairs { grid-template-columns: repeat(3, 1fr); }
+    .clip { grid-template-columns: auto 1fr; gap: 56px; }
   }
   @media (max-width: 400px) {
     .brand span { font-size: 1.2rem; }
@@ -237,7 +244,7 @@
     <nav class="main" aria-label="Navigation">
       <a href="#leistungen">Leistungen</a>
       <a href="#preise">Preise</a>
-      <a href="#ergebnis">Ergebnis</a>
+      <a href="#ergebnis">Vorher &amp; nachher</a>
       <a href="#ablauf">Ablauf</a>
       <a href="#besuch">Besuch</a>
     </nav>
@@ -374,7 +381,7 @@
     </div>
   </section>
 
-  <!-- Vorher / Nachher -->
+  <!-- Vorher / Nachher (echte Bilder aus dem Instagram-Video von Fresh & Clean) -->
   <section id="ergebnis" style="background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
     <div class="wrap">
       <div class="sec-head">
@@ -382,36 +389,38 @@
           <span class="sec-num">03 —</span>
           <h2>Vorher &amp; <em>nachher</em></h2>
         </div>
-        <p class="lead">Zieh den Regler zur Seite und vergleiche.</p>
+        <p class="lead">Echte Ergebnisse aus unserer Arbeit: eine Innenraumaufbereitung, Schritt für Schritt.</p>
       </div>
-      <div class="ba-wrap">
-        <figure class="frame" style="padding:14px">
-          <span class="c3"></span><span class="c4"></span>
-          <div class="ba" id="ba" style="--pos:50%">
-            <svg viewBox="0 0 800 500" aria-hidden="true">
-              <rect width="800" height="500" fill="#2a2620"/><rect y="360" width="800" height="140" fill="#211e19"/>
-              <path d="M120 330c0-30 14-46 46-54l92-16c30-40 72-70 140-72 78-2 128 24 170 66l78 14c34 8 60 26 60 60v14c0 10-8 18-18 18H138c-10 0-18-8-18-18z" fill="#5a5348"/>
-              <path d="M276 260c26-34 60-56 110-58 58-2 98 18 128 56z" fill="#47443d"/>
-              <g fill="#3c342a" opacity=".85"><circle cx="220" cy="320" r="30"/><circle cx="300" cy="340" r="22"/><circle cx="520" cy="310" r="34"/><circle cx="610" cy="330" r="20"/><ellipse cx="420" cy="300" rx="60" ry="18"/></g>
-              <circle cx="230" cy="372" r="46" fill="#171512"/><circle cx="230" cy="372" r="24" fill="#3a3429"/>
-              <circle cx="570" cy="372" r="46" fill="#171512"/><circle cx="570" cy="372" r="24" fill="#3a3429"/>
-            </svg>
-            <svg class="after" viewBox="0 0 800 500" aria-hidden="true">
-              <defs><linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3c78"/><stop offset=".6" stop-color="#1d1830"/><stop offset="1" stop-color="#121018"/></linearGradient></defs>
-              <rect width="800" height="500" fill="#16141b"/><rect y="360" width="800" height="140" fill="#110f15"/>
-              <path d="M120 330c0-30 14-46 46-54l92-16c30-40 72-70 140-72 78-2 128 24 170 66l78 14c34 8 60 26 60 60v14c0 10-8 18-18 18H138c-10 0-18-8-18-18z" fill="url(#b2)" stroke="#8b74d8" stroke-width="1.5"/>
-              <path d="M276 260c26-34 60-56 110-58 58-2 98 18 128 56z" fill="#b8a8f0" opacity=".3"/>
-              <path d="M150 300c140-20 420-18 560 8" stroke="#efeae2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
-              <circle cx="230" cy="372" r="46" fill="#0b0b0e"/><circle cx="230" cy="372" r="24" fill="#3b3550"/><circle cx="230" cy="372" r="7" fill="#d8d0f2"/>
-              <circle cx="570" cy="372" r="46" fill="#0b0b0e"/><circle cx="570" cy="372" r="24" fill="#3b3550"/><circle cx="570" cy="372" r="7" fill="#d8d0f2"/>
-              <g fill="#efeae2"><path d="M470 150l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M640 250l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
-            </svg>
-            <div class="handle"></div>
-            <input type="range" min="0" max="100" value="50" aria-label="Vorher und nachher vergleichen">
+      <div class="pairs">
+        <figure class="pair">
+          <div class="imgs">
+            <div class="ph-img"><img src="bilder/ergebnis/sitz-vorher.jpg" alt="Einzelsitz vorher: verschmutzt" width="600" height="800" loading="lazy"><span class="tag">Vorher</span></div>
+            <div class="ph-img"><img src="bilder/ergebnis/sitz-nachher.jpg" alt="Einzelsitz nachher: gereinigt" width="600" height="800" loading="lazy"><span class="tag after">Nachher</span></div>
           </div>
+          <figcaption><b>Einzelsitz</b><span>Innenraum</span></figcaption>
         </figure>
-        <div class="ba-cap"><span>Vorher</span><span>Nachher</span></div>
-        <p class="menu-note"><span class="ph">Platzhalter:</span> Hier kommen eure echten Vorher-/Nachher-Fotos hinein.</p>
+        <figure class="pair">
+          <div class="imgs">
+            <div class="ph-img"><img src="bilder/ergebnis/rueckbank-vorher.jpg" alt="Rückbank vorher: verschmutzt" width="600" height="800" loading="lazy"><span class="tag">Vorher</span></div>
+            <div class="ph-img"><img src="bilder/ergebnis/rueckbank-nachher.jpg" alt="Rückbank nachher: gereinigt" width="600" height="800" loading="lazy"><span class="tag after">Nachher</span></div>
+          </div>
+          <figcaption><b>Rückbank</b><span>Polster</span></figcaption>
+        </figure>
+        <figure class="pair">
+          <div class="imgs">
+            <div class="ph-img"><img src="bilder/ergebnis/boden-vorher.jpg" alt="Boden vorher: verschmutzt" width="600" height="800" loading="lazy"><span class="tag">Vorher</span></div>
+            <div class="ph-img"><img src="bilder/ergebnis/boden-nachher.jpg" alt="Boden nachher: gereinigt" width="600" height="800" loading="lazy"><span class="tag after">Nachher</span></div>
+          </div>
+          <figcaption><b>Boden</b><span>Innenraum</span></figcaption>
+        </figure>
+      </div>
+      <div class="clip">
+        <video src="bilder/ergebnis/clip-polster.mp4" poster="bilder/ergebnis/clip-polster.jpg" muted loop playsinline preload="metadata" aria-label="Polsterreinigung mit Bürste"></video>
+        <div>
+          <span class="label">Im Einsatz</span>
+          <h3>Tiefenreinigung <em>der Polster</em></h3>
+          <p class="lead">Mit Bürste und Absaugung holen wir den Schmutz aus dem Stoff, nicht nur von der Oberfläche.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -527,8 +536,11 @@ const CONFIG = {
       a.addEventListener("click", e => { e.preventDefault(); toast.classList.add("show"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("show"), 2600); });
     }
   });
-  const ba = document.getElementById("ba"), r = ba.querySelector("input");
-  r.addEventListener("input", () => ba.style.setProperty("--pos", r.value + "%"));
+  const vid = document.querySelector(".clip video");
+  if (vid) {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) vid.controls = true;
+    else if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? vid.play().catch(() => {}) : vid.pause()), { threshold: .4 }).observe(vid);
+  }
   document.getElementById("y").textContent = new Date().getFullYear();
 })();
 </script>
