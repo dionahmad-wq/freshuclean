@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh &amp; Clean – Autoaufbereitung in Wendeburg-Wense</title>
+<meta name="description" content="Fresh &amp; Clean – Autoaufbereitung in Wendeburg-Wense. Du bringst den Schlüssel, wir den Glanz: Innenreinigung, Außenaufbereitung, Politur und mehr. Termin einfach per WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#151515">
+<link rel="icon" href="bilder/icon.png">
+<link rel="apple-touch-icon" href="bilder/icon.png">
+<style>
+  :root { --bg: #151515; --surface: #1c1b21; --surface-2: #24222b; --line: #2f2c38; --text: #f4f2f8; --muted: #a8a3b6; --aqua: #9b7ff0; --aqua-2: #6448a0; --ph: #ffcf3a; --radius: 18px; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 1.0625rem; line-height: 1.6; overflow-wrap: break-word; }
+  a { color: var(--aqua); }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 64px 0; scroll-margin-top: 70px; }
+  h1, h2, h3 { margin: 0 0 .5em; line-height: 1.08; letter-spacing: -.02em; }
+  h1 { font-size: clamp(2.2rem, 9vw, 4.2rem); font-weight: 900; }
+  h2 { font-size: clamp(1.8rem, 6.5vw, 2.8rem); font-weight: 900; }
+  h3 { font-size: 1.15rem; }
+  .grad { background: linear-gradient(90deg, var(--aqua), var(--aqua-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .kicker { color: var(--aqua); font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; display: inline-block; margin-bottom: 12px; }
+  .lead { color: var(--muted); font-size: 1.12rem; max-width: 36rem; }
+  /* Platzhalter: gelb markiert, bis der Kunde echte Angaben liefert */
+  .ph { background: rgba(255,207,58,.14); color: var(--ph); border: 1px dashed var(--ph); border-radius: 6px; padding: 0 6px; font-weight: 700; white-space: nowrap; }
+
+  .draft { background: var(--ph); color: #1a1400; text-align: center; font-size: .88rem; font-weight: 700; padding: 8px 14px; }
+
+  header { position: sticky; top: 0; z-index: 20; background: rgba(21,21,21,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 62px; }
+  .logo { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 900; font-size: 1.25rem; letter-spacing: -.02em; }
+  .logo img { width: 48px; height: auto; flex: none; }
+  .logo b { color: var(--aqua); font-weight: 900; }
+  nav { display: none; gap: 22px; }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: var(--text); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 24px; border-radius: 999px; font-weight: 800; font-size: 1rem; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-family: inherit; transition: transform .15s ease, box-shadow .15s ease; }
+  .btn:active { transform: scale(.98); }
+  .btn-main { background: linear-gradient(90deg, var(--aqua), var(--aqua-2)); color: #fff; box-shadow: 0 10px 30px rgba(124,92,214,.25); }
+  .btn-main:hover { box-shadow: 0 14px 40px rgba(124,92,214,.4); }
+  .btn-ghost { background: transparent; color: var(--text); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--aqua); }
+  .btn-sm { padding: 9px 16px; font-size: .88rem; }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; padding: 56px 0 40px; background:
+      radial-gradient(600px 380px at 85% 10%, rgba(124,92,214,.18), transparent 70%),
+      radial-gradient(500px 300px at 0% 100%, rgba(100,72,160,.12), transparent 70%); }
+  .hero-grid { display: grid; gap: 36px; align-items: center; }
+  .hero .actions { display: flex; flex-direction: column; gap: 12px; margin-top: 26px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
+  .badges li { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; font-size: .9rem; color: var(--muted); }
+  .badges li::before { content: "✓ "; color: var(--aqua); font-weight: 900; }
+  .hero-car { width: 100%; max-width: 540px; height: auto; margin: 0 auto; display: block; filter: drop-shadow(0 0 40px rgba(124,92,214,.25)); }
+
+  /* Vorher / Nachher */
+  .ba { position: relative; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 10; background: #1a1820; user-select: none; touch-action: pan-y; max-width: 820px; }
+  .ba svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .ba .after { clip-path: inset(0 0 0 var(--pos, 50%)); }
+  .ba .handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 3px; background: #fff; transform: translateX(-50%); pointer-events: none; box-shadow: 0 0 12px rgba(0,0,0,.6); }
+  .ba .handle::after { content: "⟷"; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 46px; height: 46px; border-radius: 50%; background: #fff; color: #151515; display: grid; place-items: center; font-weight: 900; font-size: 1.2rem; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+  .ba .tag { position: absolute; top: 12px; font-size: .78rem; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(0,0,0,.6); color: #fff; }
+  .ba .tag.l { left: 12px; } .ba .tag.r { right: 12px; background: rgba(124,92,214,.85); color: #fff; }
+  .ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+  .ba-note { color: var(--muted); font-size: .92rem; margin-top: 12px; }
+
+  /* Leistungen */
+  .grid { display: grid; gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .svc { display: flex; flex-direction: column; }
+  .svc .ico { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: rgba(124,92,214,.12); color: var(--aqua); margin-bottom: 14px; }
+  .svc .ico svg { width: 24px; height: 24px; }
+  .svc p { color: var(--muted); margin: 0 0 14px; flex: 1; }
+  .svc .price { font-weight: 900; font-size: 1.1rem; }
+  .svc.top { border-color: var(--aqua); box-shadow: 0 0 0 1px rgba(124,92,214,.3), 0 20px 50px rgba(124,92,214,.08); position: relative; }
+  .svc.top .flag { position: absolute; top: -12px; left: 20px; background: var(--aqua); color: #fff; font-size: .75rem; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; padding: 3px 10px; border-radius: 999px; }
+  .note { color: var(--muted); font-size: .92rem; margin-top: 16px; }
+
+  /* Ablauf */
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: s; }
+  .steps li { counter-increment: s; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 20px 20px 78px; position: relative; }
+  .steps li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-weight: 900; color: #fff; background: linear-gradient(135deg, var(--aqua), var(--aqua-2)); }
+  .steps p { margin: 0; color: var(--muted); }
+
+  /* Standort */
+  .info { display: grid; gap: 16px; }
+  .hours { list-style: none; margin: 0; padding: 0; }
+  .hours li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .hours li:last-child { border-bottom: 0; }
+  .map { position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #1a1820; }
+  .map svg { width: 100%; height: 100%; display: block; }
+  .contact-list { display: grid; gap: 10px; margin-top: 16px; }
+
+  /* CTA */
+  .cta { text-align: center; background: radial-gradient(500px 220px at 50% 0%, rgba(124,92,214,.2), transparent 70%), var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .cta .lead { margin: 0 auto 24px; }
+
+  footer { padding: 32px 0 90px; color: var(--muted); font-size: .9rem; }
+  footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 20px; }
+  footer a { color: var(--muted); }
+
+  .wa-float { position: fixed; right: 16px; bottom: 16px; z-index: 30; width: 58px; height: 58px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 10px 30px rgba(0,0,0,.5); text-decoration: none; }
+  .wa-float svg { width: 30px; height: 30px; }
+  .toast { position: fixed; left: 50%; bottom: 88px; transform: translateX(-50%) translateY(20px); background: var(--ph); color: #1a1400; padding: 12px 16px; border-radius: 12px; font-weight: 700; font-size: .92rem; opacity: 0; pointer-events: none; transition: .2s; z-index: 40; width: max-content; max-width: calc(100% - 32px); text-align: center; }
+  .toast.show { opacity: 1; transform: translateX(-50%); }
+
+  @media (min-width: 640px) {
+    .hero .actions { flex-direction: row; flex-wrap: wrap; }
+    .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 900px) {
+    section { padding: 96px 0; }
+    nav { display: flex; }
+    .hero { padding: 90px 0 70px; }
+    .hero-grid { grid-template-columns: 1.1fr 1fr; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .steps { grid-template-columns: repeat(3, 1fr); }
+    .info { grid-template-columns: 1fr 1fr; }
+    .wa-float { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<div class="draft">Entwurf von Webdesign Salzgitter · <span style="text-decoration:underline dotted">gelb markiert</span> = fehlt noch</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Fresh &amp; Clean – zum Anfang">
+      <img src="bilder/auto-klein.png" alt="" width="48" height="19">
+      <span>Fresh <b>&amp;</b> Clean</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#vorher-nachher">Vorher/Nachher</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#standort">Standort</a>
+    </nav>
+    <a class="btn btn-main btn-sm js-wa" href="#kontakt">Termin</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Autoaufbereitung · Wendeburg-Wense</span>
+        <h1>Du bringst den Schlüssel.<br><span class="grad">Wir den Glanz.</span></h1>
+        <p class="lead">Innen, außen, Lack und Polster: Wir bringen dein Fahrzeug wieder zum Glänzen. Termin einfach per WhatsApp.</p>
+        <div class="actions">
+          <a class="btn btn-main js-wa" href="#kontakt">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+            Termin per WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#leistungen">Leistungen &amp; Preise</a>
+        </div>
+        <ul class="badges">
+          <li>Innen &amp; außen</li>
+          <li>Lack &amp; Polster</li>
+          <li>Wendeburg &amp; Umgebung</li>
+        </ul>
+      </div>
+      <img class="hero-car" src="bilder/auto.png" alt="Fresh &amp; Clean Logo: glänzendes Auto" width="600" height="240">
+    </div>
+  </section>
+
+  <section id="vorher-nachher">
+    <div class="wrap">
+      <span class="kicker">Vorher / Nachher</span>
+      <h2>Zieh den Regler.</h2>
+      <p class="lead" style="margin-bottom:24px">So sieht der Unterschied aus. Hier kommen eure echten Fotos rein.</p>
+      <div class="ba" id="ba" style="--pos:50%">
+        <svg viewBox="0 0 800 500" aria-hidden="true">
+          <rect width="800" height="500" fill="#2a241c"/>
+          <rect y="360" width="800" height="140" fill="#1d1913"/>
+          <path d="M120 330c0-30 14-46 46-54l92-16c30-40 72-70 140-72 78-2 128 24 170 66l78 14c34 8 60 26 60 60v14c0 10-8 18-18 18H138c-10 0-18-8-18-18z" fill="#5d5547"/>
+          <path d="M276 260c26-34 60-56 110-58 58-2 98 18 128 56z" fill="#4a473f"/>
+          <g fill="#3c3226" opacity=".85"><circle cx="220" cy="320" r="30"/><circle cx="300" cy="340" r="22"/><circle cx="520" cy="310" r="34"/><circle cx="610" cy="330" r="20"/><ellipse cx="420" cy="300" rx="60" ry="18"/></g>
+          <g fill="none" stroke="#2c251c" stroke-width="4" opacity=".7"><path d="M330 230l40 18M470 222l30 26M560 300l50-8"/></g>
+          <circle cx="230" cy="372" r="46" fill="#151210"/><circle cx="230" cy="372" r="24" fill="#3a3329"/>
+          <circle cx="570" cy="372" r="46" fill="#151210"/><circle cx="570" cy="372" r="24" fill="#3a3329"/>
+        </svg>
+        <svg class="after" viewBox="0 0 800 500" aria-hidden="true">
+          <defs><linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b4790"/><stop offset=".6" stop-color="#241c3a"/><stop offset="1" stop-color="#151020"/></linearGradient></defs>
+          <rect width="800" height="500" fill="#17131f"/>
+          <rect y="360" width="800" height="140" fill="#110e18"/>
+          <path d="M120 330c0-30 14-46 46-54l92-16c30-40 72-70 140-72 78-2 128 24 170 66l78 14c34 8 60 26 60 60v14c0 10-8 18-18 18H138c-10 0-18-8-18-18z" fill="url(#b2)" stroke="#7d63c9" stroke-width="2"/>
+          <path d="M276 260c26-34 60-56 110-58 58-2 98 18 128 56z" fill="#b9a5ff" opacity=".45"/>
+          <path d="M150 300c140-20 420-18 560 8" stroke="#e4dbff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/>
+          <circle cx="230" cy="372" r="46" fill="#05070a"/><circle cx="230" cy="372" r="24" fill="#3c4f66"/><circle cx="230" cy="372" r="8" fill="#c7d6e6"/>
+          <circle cx="570" cy="372" r="46" fill="#05070a"/><circle cx="570" cy="372" r="24" fill="#3c4f66"/><circle cx="570" cy="372" r="8" fill="#c7d6e6"/>
+          <g fill="#f1ecff"><path d="M470 150l6 15 15 6-15 6-6 15-6-15-15-6 15-6z"/><path d="M640 250l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M300 210l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+        </svg>
+        <span class="tag l">Vorher</span><span class="tag r">Nachher</span>
+        <div class="handle"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Vorher/Nachher vergleichen">
+      </div>
+      <p class="ba-note"><span class="ph">Platzhalter</span> Hier kommen 4–8 echte Vorher/Nachher-Fotos von euren Autos rein.</p>
+    </div>
+  </section>
+
+  <section id="leistungen" style="background:var(--surface)">
+    <div class="wrap">
+      <span class="kicker">Leistungen</span>
+      <h2>Was wir machen</h2>
+      <div class="grid grid-3" style="margin-top:28px">
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18v-5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v5"/><path d="M4 18h16M7 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg></div>
+          <h3>Innenreinigung</h3>
+          <p>Saugen, Polster, Kunststoffe, Scheiben innen. Frischer Geruch inklusive.</p>
+          <div class="price">ab <span class="ph">XX €</span></div>
+        </div>
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4.5 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 3-6.5 6-11z"/></svg></div>
+          <h3>Außenaufbereitung</h3>
+          <p>Handwäsche, Felgen, Insektenentfernung und Scheiben außen.</p>
+          <div class="price">ab <span class="ph">XX €</span></div>
+        </div>
+        <div class="card svc top">
+          <span class="flag">Unser Tipp</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.6 7.1 17.2l.9-5.5-4-3.9 5.6-.8z"/></svg></div>
+          <h3>Komplettaufbereitung</h3>
+          <p>Innen und außen, alles in einem. Ideal vor dem Verkauf oder einfach so.</p>
+          <div class="price">ab <span class="ph">XX €</span></div>
+        </div>
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8 12a4 4 0 0 1 4-4"/></svg></div>
+          <h3>Politur &amp; Lack</h3>
+          <p>Kratzer und Schlieren raus, Glanz rein. Optional mit Versiegelung.</p>
+          <div class="price">ab <span class="ph">XX €</span></div>
+        </div>
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="3"/><path d="M7 7V5M17 7V5"/></svg></div>
+          <h3>Polster &amp; Leder</h3>
+          <p>Tiefenreinigung von Sitzen und Teppichen, Lederpflege.</p>
+          <div class="price">ab <span class="ph">XX €</span></div>
+        </div>
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16" opacity=".2"/><path d="M5 9c2-3 5-3 7 0s5 3 7 0M5 15c2-3 5-3 7 0s5 3 7 0"/></svg></div>
+          <h3>Geruchsentfernung</h3>
+          <p>Rauch, Tiere, Feuchtigkeit: Gerüche dauerhaft raus.</p>
+          <div class="price">ab <span class="ph">XX €</span></div>
+        </div>
+      </div>
+      <p class="note"><span class="ph">Bitte prüfen</span> Leistungen und Preise sind Vorschläge – hier kommen eure echten Angebote rein. Preise je nach Fahrzeuggröße und Zustand.</p>
+    </div>
+  </section>
+
+  <section id="ablauf">
+    <div class="wrap">
+      <span class="kicker">So läuft's</span>
+      <h2>In 3 Schritten glänzend</h2>
+      <ol class="steps" style="margin-top:28px">
+        <li><h3>Termin machen</h3><p>Schreib uns per WhatsApp, welches Auto und was gemacht werden soll.</p></li>
+        <li><h3>Auto vorbeibringen</h3><p>Du bringst dein Auto nach Wense. Wir sagen dir, wann es fertig ist.</p></li>
+        <li><h3>Glänzend abholen</h3><p>Du holst dein Auto ab und zahlst vor Ort.</p></li>
+      </ol>
+      <p class="note"><span class="ph">Bitte prüfen</span> Kommt ihr auch zum Kunden (mobil)? Dann passe ich Schritt 2 an.</p>
+    </div>
+  </section>
+
+  <section id="standort" style="background:var(--surface)">
+    <div class="wrap info">
+      <div>
+        <span class="kicker">Standort &amp; Zeiten</span>
+        <h2>Hier findest du uns</h2>
+        <p style="font-size:1.1rem;margin:0 0 18px"><strong data-c="name">Fresh &amp; Clean</strong><br>Dorfstraße 6<br>38176 Wendeburg-Wense</p>
+        <div class="card">
+          <h3>Öffnungszeiten</h3>
+          <ul class="hours">
+            <li><span>Montag – Freitag</span><span class="ph">XX:XX – XX:XX</span></li>
+            <li><span>Samstag</span><span class="ph">XX:XX – XX:XX</span></li>
+            <li><span>Sonntag</span><span>geschlossen</span></li>
+          </ul>
+        </div>
+        <div class="contact-list" id="kontakt">
+          <a class="btn btn-main js-wa" href="#kontakt">Termin per WhatsApp</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Dorfstra%C3%9Fe+6%2C+38176+Wendeburg" target="_blank" rel="noopener">Route planen</a>
+        </div>
+      </div>
+      <div class="map" aria-label="Karte (Platzhalter)">
+        <svg viewBox="0 0 400 300" aria-hidden="true">
+          <rect width="400" height="300" fill="#1a1820"/>
+          <path d="M0 200 C120 180 220 220 400 170" stroke="#2b2736" stroke-width="22" fill="none"/>
+          <path d="M150 0 L190 300" stroke="#2b2736" stroke-width="14"/>
+          <path d="M0 90 L400 120" stroke="#24212d" stroke-width="9"/>
+          <path d="M300 0 L280 300" stroke="#24212d" stroke-width="9"/>
+          <text x="20" y="190" fill="#5d5870" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Dorfstraße</text>
+          <circle cx="214" cy="150" r="36" fill="rgba(124,92,214,.15)"/>
+          <path d="M214 120c-12 0-21 9-21 21 0 16 21 37 21 37s21-21 21-37c0-12-9-21-21-21z" fill="#9b7ff0"/>
+          <circle cx="214" cy="141" r="7" fill="#151515"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Schlüssel bereit? <span class="grad">Wir machen den Rest.</span></h2>
+      <p class="lead">Schick uns ein Foto von deinem Auto per WhatsApp und wir sagen dir, was es kostet.</p>
+      <a class="btn btn-main js-wa" href="#kontakt">Jetzt per WhatsApp anfragen</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="text-align:center;margin-bottom:24px"><img src="bilder/logo.jpg" alt="Fresh &amp; Clean – Du bringst den Schlüssel, wir den Glanz" width="220" height="220" style="width:180px;height:auto;border-radius:16px" loading="lazy"></div>
+  <div class="wrap row">
+    <span>© <span id="y">2026</span> <span data-c="name">Fresh &amp; Clean</span> · Autoaufbereitung Wendeburg-Wense</span>
+    <span><a href="#top">Impressum</a> · <a href="#top">Datenschutz</a> <span class="ph">kommt noch</span></span>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#kontakt" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+</a>
+<div class="toast" id="toast" role="status" aria-live="polite">Entwurf: Hier kommt eure WhatsApp-Nummer rein.</div>
+
+<script>
+// ============================================================
+// CONFIG: Daten von Fresh & Clean. Leere Felder = Platzhalter bleibt.
+// ============================================================
+const CONFIG = {
+  whatsapp: "",   // z. B. "4915112345678" (nur Ziffern, mit 49 vorne)
+  waText: "Hallo, ich hätte gern einen Termin für die Autoaufbereitung. Mein Auto: "
+};
+// ============================================================
+(function () {
+  const phone = CONFIG.whatsapp.replace(/\D/g, "");
+  const toast = document.getElementById("toast"); let t;
+  document.querySelectorAll(".js-wa").forEach(a => {
+    if (phone) {
+      a.href = "https://wa.me/" + phone + "?text=" + encodeURIComponent(CONFIG.waText);
+      a.target = "_blank"; a.rel = "noopener";
+    } else {
+      a.addEventListener("click", e => { e.preventDefault(); toast.classList.add("show"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("show"), 2600); });
+    }
+  });
+  // Vorher/Nachher-Regler
+  const ba = document.getElementById("ba"), r = ba.querySelector("input");
+  const set = v => ba.style.setProperty("--pos", v + "%");
+  r.addEventListener("input", () => set(r.value));
+  document.getElementById("y").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
