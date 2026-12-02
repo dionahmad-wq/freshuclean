@@ -112,6 +112,33 @@
   .item p { margin: 8px 0 0 40px; color: var(--muted); font-size: .95rem; max-width: 30rem; }
   .menu-note { margin: 26px 0 0; font-size: .85rem; color: var(--faint); }
 
+  /* Leistungen (ohne Einzelpreise) */
+  .svc-list { display: grid; gap: 0 64px; }
+  .svc-list .item p { margin-left: 40px; }
+
+  /* Preise nach Fahrzeugklasse */
+  .promo { display: grid; gap: 14px; align-items: center; border: 1px solid var(--violet); padding: 22px 24px; margin-bottom: 40px; position: relative; background: linear-gradient(90deg, rgba(100,72,160,.16), transparent 70%); }
+  .promo .k { font-size: .66rem; letter-spacing: .24em; text-transform: uppercase; color: var(--violet); }
+  .promo h3 { font-size: 1.6rem; }
+  .promo p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .promo .val { font-family: var(--serif); font-size: 1.1rem; color: var(--ivory); white-space: nowrap; }
+  .tiers { display: grid; gap: 16px; }
+  .tier { border: 1px solid var(--line); padding: 26px 24px 24px; display: flex; flex-direction: column; background: var(--ink); position: relative; }
+  .tier .cls { font-size: .66rem; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+  .tier h3 { font-size: 1.7rem; margin: 6px 0 2px; }
+  .tier .ex { color: var(--faint); font-size: .85rem; margin: 0 0 22px; }
+  .tier .was { font-size: .8rem; color: var(--faint); letter-spacing: .06em; }
+  .tier .was s { text-decoration-color: var(--violet); text-decoration-thickness: 1px; }
+  .tier .now { font-family: var(--serif); font-size: 2.6rem; line-height: 1; margin: 6px 0 18px; }
+  .tier .now small { font-family: var(--sans); font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-right: 8px; vertical-align: middle; }
+  .tier ul { list-style: none; padding: 0; margin: 0 0 22px; border-top: 1px solid var(--line); flex: 1; }
+  .tier li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .9rem; color: var(--muted); display: flex; gap: 10px; }
+  .tier li::before { content: "—"; color: var(--violet); }
+  .tier li.gift { color: var(--ivory); }
+  .tier li.gift::before { content: "✦"; }
+  .tier .btn { width: 100%; }
+  .fine { margin: 26px 0 0; font-size: .82rem; color: var(--faint); max-width: 52rem; }
+
   /* Vorher / Nachher */
   .ba-wrap { max-width: 920px; }
   .ba { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--ink-2); user-select: none; touch-action: pan-y; }
@@ -160,7 +187,9 @@
 
   @media (min-width: 720px) {
     .topbar .r { display: block; }
-    .menu { grid-template-columns: 1fr 1fr; }
+    .menu, .svc-list { grid-template-columns: 1fr 1fr; }
+    .tiers { grid-template-columns: 1fr 1fr; }
+    .promo { grid-template-columns: 1fr auto; }
     .item:nth-last-child(2) { border-bottom: 1px solid var(--line); }
     .steps { grid-template-columns: repeat(3, 1fr); gap: 0 40px; }
     footer .grid { grid-template-columns: auto 1fr auto; gap: 40px; }
@@ -173,6 +202,7 @@
     .sec-head { grid-template-columns: 1fr 1fr; align-items: end; gap: 40px; }
     .visit { grid-template-columns: 1fr 1.1fr; gap: 72px; align-items: start; }
     .wa { display: none; }
+    .tiers { grid-template-columns: repeat(4, 1fr); }
   }
   @media (max-width: 400px) {
     .brand span { font-size: 1.2rem; }
@@ -194,7 +224,7 @@
 <div class="topbar">
   <div class="wrap">
     <span>Dorfstraße 6 · Wendeburg-Wense</span>
-    <span class="r">Termine nach Vereinbarung</span>
+    <span class="r">Termine nach Vereinbarung · <a href="tel:+4917672347837" style="text-decoration:none">+49 176 72347837</a></span>
   </div>
 </div>
 
@@ -206,6 +236,7 @@
     </a>
     <nav class="main" aria-label="Navigation">
       <a href="#leistungen">Leistungen</a>
+      <a href="#preise">Preise</a>
       <a href="#ergebnis">Ergebnis</a>
       <a href="#ablauf">Ablauf</a>
       <a href="#besuch">Besuch</a>
@@ -227,12 +258,12 @@
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
             Termin anfragen
           </a>
-          <a class="arrow" href="#leistungen">Leistungen ansehen <span aria-hidden="true">→</span></a>
+          <a class="arrow" href="#preise">Preise ansehen <span aria-hidden="true">→</span></a>
         </div>
         <div class="facts">
           <div><b>Innen</b>Innenraum &amp; Polster</div>
           <div><b>Außen</b>Lack &amp; Politur</div>
-          <div><b>Termin</b>per WhatsApp</div>
+          <div><b>ab 289 €</b>Komplett&shy;aufbereitung</div>
         </div>
       </div>
       <figure class="frame">
@@ -253,17 +284,93 @@
           <span class="sec-num">01 —</span>
           <h2>Leistungen</h2>
         </div>
-        <p class="lead">Von der gründlichen Innenreinigung bis zur Politur. Die Preise richten sich nach Fahrzeuggröße und Zustand.</p>
+        <p class="lead">Vom Innenraum bis zur Keramikversiegelung. Alles einzeln oder als Komplettaufbereitung buchbar.</p>
       </div>
-      <div class="menu">
-        <div class="item"><div class="row"><span class="no">i.</span><h3>Innenreinigung</h3><span class="dots"></span><span class="price"><small>ab</small><span class="ph">XX €</span></span></div><p>Saugen, Kunststoffe, Polster und Scheiben innen.</p></div>
-        <div class="item"><div class="row"><span class="no">ii.</span><h3>Außenaufbereitung</h3><span class="dots"></span><span class="price"><small>ab</small><span class="ph">XX €</span></span></div><p>Handwäsche, Felgen, Insektenentfernung, Scheiben außen.</p></div>
-        <div class="item"><div class="row"><span class="no">iii.</span><h3>Komplettaufbereitung</h3><span class="dots"></span><span class="price"><small>ab</small><span class="ph">XX €</span></span></div><p>Innen und außen in einem Termin, etwa vor dem Verkauf.</p></div>
-        <div class="item"><div class="row"><span class="no">iv.</span><h3>Politur &amp; Lack</h3><span class="dots"></span><span class="price"><small>ab</small><span class="ph">XX €</span></span></div><p>Schlieren und feine Kratzer entfernen, Glanz zurückholen.</p></div>
-        <div class="item"><div class="row"><span class="no">v.</span><h3>Polster &amp; Leder</h3><span class="dots"></span><span class="price"><small>ab</small><span class="ph">XX €</span></span></div><p>Tiefenreinigung von Sitzen und Teppichen, Lederpflege.</p></div>
-        <div class="item"><div class="row"><span class="no">vi.</span><h3>Geruchsentfernung</h3><span class="dots"></span><span class="price"><small>ab</small><span class="ph">XX €</span></span></div><p>Gegen Rauch-, Tier- und Feuchtigkeitsgerüche.</p></div>
+      <div class="svc-list menu">
+        <div class="item"><div class="row"><span class="no">i.</span><h3>Innenraum</h3></div><p>Professionelle Reinigung des gesamten Innenraums.</p></div>
+        <div class="item"><div class="row"><span class="no">ii.</span><h3>Außenaufbereitung</h3></div><p>Gründliche Fahrzeugwäsche von Lack, Felgen und Scheiben.</p></div>
+        <div class="item"><div class="row"><span class="no">iii.</span><h3>One-Step-Politur</h3></div><p>Politur in einem Durchgang für maximalen Glanz.</p></div>
+        <div class="item"><div class="row"><span class="no">iv.</span><h3>Kratzerentfernung</h3></div><p>Kratzer im Lack reduzieren, damit er wieder wie neu wirkt.</p></div>
+        <div class="item"><div class="row"><span class="no">v.</span><h3>Keramikversiegelung</h3></div><p>Langanhaltender Schutz für den Lack.</p></div>
       </div>
-      <p class="menu-note"><span class="ph">Bitte prüfen:</span> Leistungen und Preise sind Vorschläge und werden durch euer Angebot ersetzt.</p>
+    </div>
+  </section>
+
+  <!-- Preise -->
+  <section id="preise" style="background:var(--ink-2);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-num">02 —</span>
+          <h2>Komplett&shy;aufbereitung <em>nach Fahrzeugklasse</em></h2>
+        </div>
+        <p class="lead">Innen und außen inklusive One-Step-Politur. Der Preis richtet sich nach der Größe deines Fahrzeugs.</p>
+      </div>
+
+      <div class="promo js-promo" role="note">
+        <div>
+          <span class="k">Aktion · nur für kurze Zeit</span>
+          <h3>Reifenwechsel <em>gratis</em> dazu</h3>
+          <p>Bei jeder Komplettaufbereitung zum Aktionspreis. Termine sind begrenzt.<span class="js-promo-end"></span></p>
+        </div>
+        <span class="val">im Wert von 39,90 €</span>
+      </div>
+
+      <div class="tiers">
+        <article class="tier">
+          <span class="cls">Fahrzeugklasse</span>
+          <h3>Golf-Größe</h3>
+          <p class="ex">z. B. Golf, A3, A-Klasse</p>
+          <span class="was js-sale">statt <s>380 €</s></span>
+          <div class="now"><small>ab</small>289 €</div>
+          <ul>
+            <li>Innen + Außen</li>
+            <li>One-Step-Politur</li>
+            <li class="gift js-promo">Reifenwechsel gratis</li>
+          </ul>
+          <a class="btn btn-line js-wa" data-pkg="Golf-Größe" href="#besuch">Anfragen</a>
+        </article>
+        <article class="tier">
+          <span class="cls">Fahrzeugklasse</span>
+          <h3>Limousine</h3>
+          <p class="ex">z. B. 3er, C-Klasse, Passat</p>
+          <span class="was js-sale">statt <s>420 €</s></span>
+          <div class="now"><small>ab</small>319 €</div>
+          <ul>
+            <li>Innen + Außen</li>
+            <li>One-Step-Politur</li>
+            <li class="gift js-promo">Reifenwechsel gratis</li>
+          </ul>
+          <a class="btn btn-line js-wa" data-pkg="Limousine" href="#besuch">Anfragen</a>
+        </article>
+        <article class="tier">
+          <span class="cls">Fahrzeugklasse</span>
+          <h3>Kombi</h3>
+          <p class="ex">z. B. Passat Variant, A4 Avant</p>
+          <span class="was js-sale">statt <s>450 €</s></span>
+          <div class="now"><small>ab</small>339 €</div>
+          <ul>
+            <li>Innen + Außen</li>
+            <li>One-Step-Politur</li>
+            <li class="gift js-promo">Reifenwechsel gratis</li>
+          </ul>
+          <a class="btn btn-line js-wa" data-pkg="Kombi" href="#besuch">Anfragen</a>
+        </article>
+        <article class="tier">
+          <span class="cls">Fahrzeugklasse</span>
+          <h3>SUV</h3>
+          <p class="ex">z. B. Tiguan, X3, GLC</p>
+          <span class="was js-sale">statt <s>500 €</s></span>
+          <div class="now"><small>ab</small>389 €</div>
+          <ul>
+            <li>Innen + Außen</li>
+            <li>One-Step-Politur</li>
+            <li class="gift js-promo">Reifenwechsel gratis</li>
+          </ul>
+          <a class="btn btn-line js-wa" data-pkg="SUV" href="#besuch">Anfragen</a>
+        </article>
+      </div>
+      <p class="fine">Preise individuell auf Anfrage. Bei starken Verschmutzungen (z. B. Hunde- oder Tierhaare, extreme Verschmutzung) kann der Preis abweichen.</p>
     </div>
   </section>
 
@@ -272,7 +379,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="sec-num">02 —</span>
+          <span class="sec-num">03 —</span>
           <h2>Vorher &amp; <em>nachher</em></h2>
         </div>
         <p class="lead">Zieh den Regler zur Seite und vergleiche.</p>
@@ -314,7 +421,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="sec-num">03 —</span>
+          <span class="sec-num">04 —</span>
           <h2>So läuft es ab</h2>
         </div>
         <p class="lead">Drei Schritte, ohne Umwege.</p>
@@ -332,7 +439,7 @@
   <section id="besuch" style="background:var(--ink-2);border-top:1px solid var(--line)">
     <div class="wrap visit">
       <div>
-        <span class="sec-num">04 —</span>
+        <span class="sec-num">05 —</span>
         <h2>Besuch &amp; Termin</h2>
         <p class="addr"><small>Adresse</small>Fresh &amp; Clean<br>Dorfstraße 6<br>38176 Wendeburg-Wense</p>
         <table class="hours" aria-label="Öffnungszeiten">
@@ -340,6 +447,7 @@
           <tr><td>Samstag</td><td><span class="ph">00:00 – 00:00</span></td></tr>
           <tr><td>Sonntag</td><td>geschlossen</td></tr>
         </table>
+        <p style="margin:22px 0 0;font-size:.95rem">Telefon &amp; WhatsApp: <a href="tel:+4917672347837">+49 176 72347837</a></p>
         <div class="actions">
           <a class="btn btn-solid js-wa" href="#besuch">Termin per WhatsApp</a>
           <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Dorfstra%C3%9Fe+6%2C+38176+Wendeburg" target="_blank" rel="noopener">Route planen</a>
@@ -381,6 +489,7 @@
     <div>
       <div>Fresh &amp; Clean · Autoaufbereitung</div>
       <div>Dorfstraße 6 · 38176 Wendeburg-Wense</div>
+      <div><a href="tel:+4917672347837" style="text-decoration:none">+49 176 72347837</a></div>
       <div class="small" style="margin-top:10px">© <span id="y">2026</span> Fresh &amp; Clean</div>
     </div>
     <div class="legal"><a href="#top">Impressum</a><a href="#top">Datenschutz</a><span class="ph">folgt</span></div>
@@ -397,16 +506,22 @@
 // CONFIG: Daten von Fresh & Clean. Leere Felder = Platzhalter.
 // ============================================================
 const CONFIG = {
-  whatsapp: "",   // nur Ziffern mit 49 vorne, z. B. "4915112345678"
-  waText: "Hallo Fresh & Clean, ich hätte gern einen Termin. Mein Fahrzeug: "
+  whatsapp: "4917672347837",   // nur Ziffern mit 49 vorne
+  waText: "Hallo Fresh & Clean, ich hätte gern einen Termin. Mein Fahrzeug: ",
+  // Aktion „Reifenwechsel gratis“ + Streichpreise: true = anzeigen, false = ausblenden
+  aktion: true,
+  aktionBis: ""   // optional Enddatum als Text, z. B. "31.01.2027" (wird dann in der Aktion angezeigt)
 };
 // ============================================================
 (function () {
   const phone = CONFIG.whatsapp.replace(/\D/g, "");
   const toast = document.getElementById("toast"); let t;
+  if (!CONFIG.aktion) document.querySelectorAll(".js-promo, .js-sale").forEach(el => el.remove());
+  else if (CONFIG.aktionBis) document.querySelectorAll(".js-promo-end").forEach(el => el.textContent = " Gültig bis " + CONFIG.aktionBis + ".");
   document.querySelectorAll(".js-wa").forEach(a => {
     if (phone) {
-      a.href = "https://wa.me/" + phone + "?text=" + encodeURIComponent(CONFIG.waText);
+      const text = a.dataset.pkg ? "Hallo Fresh & Clean, ich interessiere mich für die Komplettaufbereitung (" + a.dataset.pkg + "). Mein Fahrzeug: " : CONFIG.waText;
+      a.href = "https://wa.me/" + phone + "?text=" + encodeURIComponent(text);
       a.target = "_blank"; a.rel = "noopener";
     } else {
       a.addEventListener("click", e => { e.preventDefault(); toast.classList.add("show"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("show"), 2600); });

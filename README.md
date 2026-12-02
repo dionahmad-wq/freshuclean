@@ -9,9 +9,10 @@ Gebaut von Webdesign Salzgitter. Reines HTML/CSS/JS, eine Datei (`index.html`), 
 Gelb markierte Stellen auf der Seite fehlen noch. Der gelbe „Entwurf“-Balken oben kommt weg, sobald alles fertig ist.
 
 ## Was vom Kunden noch fehlt
-- [ ] WhatsApp-Nummer (im `CONFIG` ganz unten in `index.html` eintragen → alle Termin-Buttons funktionieren)
+- [x] WhatsApp/Telefon: +49 176 72347837 (im `CONFIG`)
 - [ ] Öffnungszeiten
-- [ ] Leistungen bestätigen und Preise („ab XX €“), ggf. nach Fahrzeuggröße
+- [x] Leistungen und Preise nach Fahrzeugklasse (laut Flyer)
+- [ ] Aktion „Reifenwechsel gratis“: Enddatum? (im `CONFIG` bei `aktionBis`, ausschalten mit `aktion: false`)
 - [ ] 4–8 Vorher/Nachher-Fotopaare (gleicher Winkel)
 - [ ] Mobil (kommt zum Kunden) oder nur Standort? → Ablauf Schritt 2 anpassen
 - [ ] Impressum-Angaben (Name des Inhabers, Anschrift, Kontakt, ggf. USt-ID) + Datenschutzerklärung
