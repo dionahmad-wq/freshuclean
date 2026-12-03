@@ -16,7 +16,8 @@ Gelb markierte Stellen auf der Seite fehlen noch. Der gelbe „Entwurf“-Balken
 - [x] Vorher/Nachher: 3 Paare + Clip aus Instagram-Video (Innenraum Van) – weitere Videos/Fotos gern
 - [ ] Erlaubnis des Kunden, die Instagram-Inhalte auf der Webseite zu nutzen (kurz bestätigen lassen)
 - [ ] Mobil (kommt zum Kunden) oder nur Standort? → Ablauf Schritt 2 anpassen
-- [ ] Impressum-Angaben (Name des Inhabers, Anschrift, Kontakt, ggf. USt-ID) + Datenschutzerklärung
+- [x] Impressum & Datenschutz als Seite `impressum.html` angelegt
+- [ ] Impressum ausfüllen: Name des Inhabers, E-Mail, USt-ID/Kleinunternehmer, Anschrift prüfen, Stand – dann den gelben Entwurf-Kasten löschen
 - [ ] Domain (läuft auf den Namen des Kunden)
 - [ ] Paket: Standard (299 €) empfohlen
 
